@@ -1,12 +1,31 @@
+
+<div align="left">
+
 # Node.js REST API
 
-A structured REST API concept built with Node.js and Express, designed to demonstrate backend architecture, API routing, request validation, user management, authentication workflows, and consistent JSON responses.
+### Backend API Development with Node.js & Express.js
 
-## Overview
+A REST API solution was developed using Node.js and Express to provide a good example of backend technologies and to illustrate areas including API routing, validation, user functionality and authentication. Structured JSON responses are also provided.
 
-This project demonstrates a clean backend API structure suitable for web applications, SaaS platforms, mobile applications, dashboards, and other systems that require a RESTful backend.
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/REST-API-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JSON-lightgrey?style=for-the-badge" />
+</p>
 
-The example focuses on maintainable API patterns, clear endpoint organization, validation, error handling, and scalable backend architecture.
+</div>
+
+<hr>
+
+## 📌 Summary
+
+This is a good example of a REST API which may be used within a number of environments, for instance; web, SaaS, mobile and dashboard applications.
+
+It highlights good design aspects such as API structure, validation and error reporting together with good scalability.
+
+<hr>
 
 ## API Preview
 
@@ -22,21 +41,25 @@ The example focuses on maintainable API patterns, clear endpoint organization, v
 
 ![REST API Documentation](g23.png)
 
-## Features
+<hr>
 
-- RESTful API architecture
+## ⚙️ Functionality
+
+- REST API
 - Express.js routing
-- User management endpoints
-- Request validation
-- JSON request and response handling
-- Authentication workflow concepts
-- Role-based access control concepts
-- Protected route architecture
-- Error handling
-- Health check endpoint
-- Structured HTTP status responses
+- User functionality
+- Validation
+- JSON data
+- Authentication functionality
+- Access control functionality
+- Secure routing
+- Error reporting
+- Healthcheck
+- Standardised HTTP status information
 
-## Tech Stack
+<hr>
+
+## 🛠️ Technology
 
 - Node.js
 - Express.js
@@ -44,46 +67,69 @@ The example focuses on maintainable API patterns, clear endpoint organization, v
 - REST API
 - JSON
 
-## Example Endpoints
+<hr>
+
+## 🔗 Sample Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | `/api/health` | Check API status |
-| GET | `/api/users` | Retrieve users |
-| GET | `/api/users/:id` | Retrieve a specific user |
-| POST | `/api/users` | Create a new user |
+| GET | `/api/health` | Confirm API health |
+| GET | `/api/users` | Identify users |
+| GET | `/api/users/:id` | Identify a specific user |
+| POST | `/api/users` | Add a user |
 
-## Sample Implementation
+<hr>
 
-The repository includes a `server.js` example demonstrating Express server configuration, REST routes, request validation, user endpoints, HTTP status codes, and structured JSON responses.
+## 💻 Example
 
-## Architecture
+Within the repository there is an example server.js file which illustrates how to implement an Express.js server, define REST APIs, validate data, provide user functionality and utilise HTTP status codes along with standardised JSON information.
 
-A scalable production version of this API can follow a modular structure such as:
+<hr>
 
-`Routes → Controllers → Services → Data Layer`
+## 🏗️ Architecture
 
-Additional middleware can be introduced for authentication, authorization, validation, logging, rate limiting, and centralized error handling.
+Further to the above structure, a production grade API could be organised in a further segmented manner for example;
 
-## Use Cases
+<div align="left">
 
-This API architecture can be adapted for:
+**Routes → Controllers → Services → Data**
 
-- SaaS applications
-- Web applications
-- Mobile application backends
-- Admin dashboards
-- E-commerce platforms
-- CRM systems
-- Third-party API integrations
+</div>
 
-## Project Purpose
+Further middleware may also be added to provide functionality such as authentication, authorisation, validation, logging and error reporting.
 
-This is an independent demonstration project created to showcase Node.js, Express.js, REST API design, and backend development concepts.
+<hr>
 
-The repository uses fictional sample data and is not based on or connected to any confidential client project.
+## 🚀 Application Environments
 
----
+- SaaS
+- Web
+- Mobile – backend
+- Dashboard
+- E-commerce
+- CRM
+- External API integration
 
-**Built by Sumit Kumar**  
-Full-Stack Developer | React • Next.js • Node.js • APIs & AI Integrations
+<hr>
+
+## 🎯 Project Reason
+
+This is a self initiated project to provide an example of Node.js, Express.js, REST API and backend development functionality.
+
+Whilst the repository does include sample test data it is neither based upon nor related to any clients’ proprietary projects.
+
+<hr>
+
+## 👨‍💻 Developer
+
+**Developed by Sumit Kumar**
+
+Full-Stack Developer – React, Next.js, Node.js, APIs & AI Integrations
+
+<hr>
+
+<div align="left">
+
+### Building Scalable Backend Solutions
+
+</div>
